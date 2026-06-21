@@ -1,0 +1,60 @@
+# Python / Backend
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+
+# Databases
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+backend/data/*.db
+backend/data/*.db-journal
+backend/data/uploads/
+test_*.db
+
+# App Data / Uploads
+data/
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+backend/data/vector_store/
+
+# MLflow and Model Tracking
+mlruns/
+ml/mlruns/
+*.npy
+*.pkl
+*.joblib
+
+# Next.js / Frontend
+frontend/.next/
+frontend/node_modules/
+frontend/out/
+frontend/build/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Environments / Secrets
+.env
+backend/.env
+
+# Logs
+*.log
+logs/
+backend/logs/
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
